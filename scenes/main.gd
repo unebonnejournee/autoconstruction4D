@@ -762,7 +762,7 @@ func update_interface() -> void:
 	if dynamic_cut_allowed:
 
 		cut_state = (
-            "ACTIVE"
+			"ACTIVE"
 			if dynamic_cut_active
 			else "AUTO"
 		)
@@ -1004,7 +1004,7 @@ func update_interface() -> void:
 
 		info_label.text += (
 
-            "\n\n--- STATUT ---\n"
+			"\n\n--- STATUT ---\n"
 
 			+ status_message
 		)
@@ -1611,13 +1611,13 @@ func reset_player() -> void:
 	):
 
 		print(
-            "[OK] Position du joueur libre"
+			"[OK] Position du joueur libre"
 		)
 
 	else:
 
 		status_message = \
-            "ERREUR : world_spawn OBSTRUE"
+			"ERREUR : world_spawn OBSTRUE"
 
 		push_error(status_message)
 
@@ -2086,7 +2086,7 @@ func _input(
 			)
 
 			last_zoom_event = \
-                "Trackpad pinch"
+				"Trackpad pinch"
 
 		return
 
@@ -2124,7 +2124,7 @@ func _input(
 				)
 
 				last_zoom_event = \
-                    "Molette haut"
+					"Molette haut"
 
 			MOUSE_BUTTON_WHEEL_DOWN:
 
@@ -2136,7 +2136,7 @@ func _input(
 				)
 
 				last_zoom_event = \
-                    "Molette bas"
+					"Molette bas"
 
 
 # ==========================================
