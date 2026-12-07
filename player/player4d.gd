@@ -36,7 +36,7 @@ const BODY_SIZE := Vector3(
 )
 
 const PLAYER_COLOR := Color(
-	0.75, 0.65, 0.45
+	0.10, 0.85, 0.75
 )
 
 
