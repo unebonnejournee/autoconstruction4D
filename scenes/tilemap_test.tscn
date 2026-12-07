@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c821glkbmd8aa"]
+
+[ext_resource type="Script" uid="uid://8ayfiu2wthbw" path="res://scenes/tilemap_test.gd" id="1_rrcgd"]
+
+[node name="TileMapTest" type="Node" unique_id=76848732]
+script = ExtResource("1_rrcgd")

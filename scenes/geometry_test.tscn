@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://fumgqnlsbxpl"]
+
+[ext_resource type="Script" uid="uid://svmp5gdoyxsw" path="res://scenes/geometry_test.gd" id="1_mnt14"]
+
+[node name="GeometryTest" type="Node" unique_id=1721637170]
+script = ExtResource("1_mnt14")

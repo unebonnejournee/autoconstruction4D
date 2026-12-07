@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cw8jd7n5yx0si"]
+
+[ext_resource type="Script" uid="uid://dhyvallmcp2mg" path="res://scenes/mesh_test.gd" id="1_iy4ad"]
+
+[node name="MeshTest" type="Node3D" unique_id=1882067867]
+script = ExtResource("1_iy4ad")

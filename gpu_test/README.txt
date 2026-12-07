@@ -1,0 +1,5 @@
+BABEL 0.06.23 — prototype indépendant
+Fusionner le ZIP avec le projet existant 0.06.22. Ouvrir gpu_test/benchmark.tscn puis F6.
+1 : CPU, 2 : GPU. Attendre 12 secondes par mode. + (touche = ou pavé numérique) / - : densité. V : dithering. R : remise à zéro. F8 : arrêter.
+Les deux modes utilisent le même ensemble déterministe de cubes, le même shader de lumière et la même caméra. Le CPU reconstruit un mesh complet à chaque frame ; le GPU préalloue les cubes candidats et actualise uniquement la direction XW. Aucun face culling interne, aucune rampe, aucune collision. Le CPU de référence est volontairement simple et ne représente pas le moteur optimisé 0.06.22.
+FPS et p99 des intervalles de frames mesurés pendant 10 secondes après 1 seconde de chauffe. CPU ms = temps de calcul et soumission sur le thread principal, pas un chronométrage GPU. Les FPS peuvent être limités par VSync. Le coût de préallocation GPU est hors mesure. Les résultats ne sont pas des mesures effectuées par le développeur.

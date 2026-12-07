@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cnh024djnbeam"]
+
+[ext_resource type="Script" uid="uid://dibfpcrlcngwm" path="res://scenes/section_test.gd" id="1_d2qaj"]
+
+[node name="SectionTest" type="Node" unique_id=385145737]
+script = ExtResource("1_d2qaj")

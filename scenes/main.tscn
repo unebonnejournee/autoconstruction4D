@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cjgk4g44n5a5s"]
+
+[ext_resource type="Script" uid="uid://dlv3fiskairey" path="res://scenes/main.gd" id="1_o5qli"]
+
+[node name="main" type="Node3D" unique_id=985195860]
+script = ExtResource("1_o5qli")
